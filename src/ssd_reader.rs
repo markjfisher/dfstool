@@ -4,6 +4,7 @@ use anyhow::{Result, bail};
 use std::io::{Read, Seek, SeekFrom};
 
 pub struct SsdReader<R: Read + Seek> {
+    #[allow(dead_code)]
     stream_len: u64,
     sector_bytes: SectorBytes,
     reader: R,

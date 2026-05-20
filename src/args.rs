@@ -7,6 +7,7 @@ use std::result::Result as StdResult;
 #[derive(Debug, Parser)]
 #[command(
     name = "dfstool",
+    version,
     about = "Acorn DFS Disc Image Manager",
     after_help = "Documentation: https://github.com/rcook/dfstool/blob/main/README.md"
 )]
